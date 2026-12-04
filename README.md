@@ -7,7 +7,7 @@
 # 🌿 Reflections
 
 <!-- REFLECTION_START -->
-> *"When the noise of ambition fades, nature reminds us what was always enough."*
+> *"Strength is forged in conflict, but wisdom is found in stillness. I hope that after every challenge I face, I never lose the ability to sit quietly and admire the world that existed long before me."*
 <!-- REFLECTION_END -->
 
 </div>
